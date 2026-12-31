@@ -58,6 +58,7 @@
 #pragma once
 
 #include "quantum.h"
+#define CUSTOM_SHIFT_KEYS_NEGMODS ~MOD_MASK_SHIFT
 
 #ifdef __cplusplus
 extern "C" {

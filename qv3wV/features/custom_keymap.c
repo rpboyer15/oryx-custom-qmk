@@ -52,7 +52,7 @@ bool process_custom_keymap(uint16_t keycode, keyrecord_t *record) {
 
   case MT(MOD_RALT, KC_DOT):
     if (record->tap.count && record->event.pressed) {
-      if (get_mods() & MOD_MASK_SHIFT) {
+	  if ((get_mods() & MOD_MASK_SHIFT) && !(get_mods() & MOD_MASK_CAG)) {
         tap_code16(KC_LABK); // Shift held → <
       } else {
         tap_code16(KC_DOT); // Normal → .
@@ -63,7 +63,7 @@ bool process_custom_keymap(uint16_t keycode, keyrecord_t *record) {
 
   case MT(MOD_RCTL, KC_MINUS):
     if (record->tap.count && record->event.pressed) {
-      if (get_mods() & MOD_MASK_SHIFT) {
+	  if ((get_mods() & MOD_MASK_SHIFT) && !(get_mods() & MOD_MASK_CAG)) {
         tap_code16(KC_DQUO); // Shift held → "
       } else {
         tap_code16(KC_MINUS); // Normal → -
